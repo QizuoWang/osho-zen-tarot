@@ -4,11 +4,15 @@ import DrawPile from "./components/DrawPile";
 import allCards from "./data/cards.json";
 import { shuffle } from "./utils/shuffle";
 
-function getRandomPosition() {
+function getCenterPosition() {
   const vw = window.innerWidth;
   const vh = window.innerHeight;
-  const x = vw * 0.2 + Math.random() * vw * 0.5;
-  const y = vh * 0.15 + Math.random() * vh * 0.45;
+  // Center the card with reasonable default size estimate
+  // w-36 on desktop (144px), but account for different screen sizes
+  const cardWidth = Math.min(144, vw * 0.3);
+  const cardHeight = cardWidth * 1.5; // 2:3 aspect ratio
+  const x = (vw - cardWidth) / 2;
+  const y = (vh - cardHeight) / 2;
   return { x, y };
 }
 
@@ -19,20 +23,16 @@ export default function App() {
 
   // Deal the top card from the deck into the sandbox
   const dealCard = useCallback(() => {
-    setDeck((prev) => {
-      if (prev.length === 0) return prev;
-      const [card, ...rest] = prev;
-      const { x, y } = getRandomPosition();
-      setTopZ((z) => {
-        setActiveCards((ac) => [
-          ...ac,
-          { ...card, x, y, rotation: 0, zIndex: z + 1 },
-        ]);
-        return z + 1;
-      });
-      return rest;
-    });
-  }, []);
+    if (deck.length === 0) return;
+    const [card, ...rest] = deck;
+    const { x, y } = getCenterPosition();
+    setDeck(rest);
+    setActiveCards((ac) => [
+      ...ac,
+      { ...card, x, y, rotation: 0, zIndex: topZ + 1 },
+    ]);
+    setTopZ((z) => z + 1);
+  }, [deck, topZ]);
 
   // Bring a card to the front of the visual stack
   const bringToFront = useCallback((id) => {
@@ -96,25 +96,24 @@ export default function App() {
         <div className="flex items-center justify-between px-4 sm:px-6 py-3">
           <div className="pointer-events-auto">
             <h1 className="font-serif text-lg sm:text-xl text-zen-accent tracking-wide">
-              Osho Zen Tarot
+              奥修禅卡
             </h1>
             <p className="text-[0.65rem] text-zen-muted font-light tracking-widest uppercase">
-              Sandbox Mode
+              沙盘模式
             </p>
           </div>
 
           <div className="flex items-center gap-3 pointer-events-auto">
             {activeCards.length > 0 && (
               <span className="text-zen-muted text-xs">
-                {activeCards.length} card{activeCards.length !== 1 && "s"} on
-                table
+                {activeCards.length} 张卡牌在场
               </span>
             )}
             <button
               onClick={resetAll}
               className="text-xs px-3 py-1.5 rounded-md bg-white/5 hover:bg-white/10 border border-white/10 text-zen-muted hover:text-zen-text transition-all duration-200"
             >
-              Reset &amp; Shuffle
+              重置并洗牌
             </button>
           </div>
         </div>
@@ -130,10 +129,10 @@ export default function App() {
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-[100]">
           <div className="text-center space-y-2 animate-pulse">
             <p className="text-zen-muted/60 text-sm font-light">
-              Click the deck below to draw cards
+              点击下面的牌堆来抽取卡牌
             </p>
             <p className="text-zen-muted/40 text-xs">
-              Drag to move · Double-click to rotate · Hover for details
+              拖动移动 · 双击旋转 · 悬停查看详情
             </p>
           </div>
         </div>

@@ -2,633 +2,791 @@
   {
     "id": 0,
     "name": "The Master",
+    "nameZh": "大师",
     "suit": "master",
     "number": 0,
     "description": "The transcendence of all dualities. The Master represents the ultimate flowering of consciousness.",
+    "descriptionZh": "超越一切二元性。大师代表意识的终极绽放。",
     "imagePath": "/cards/the-master.jpg"
   },
   {
     "id": 1,
     "name": "The Fool",
+    "nameZh": "愚人",
     "suit": "major",
     "number": 0,
     "description": "A leap into the unknown. Trust and innocence guide the way forward.",
+    "descriptionZh": "跃入未知。信任和纯真指引前进的方向。",
     "imagePath": "/cards/major-00-the-fool.jpg"
   },
   {
     "id": 2,
     "name": "Existence",
+    "nameZh": "存在",
     "suit": "major",
     "number": 1,
     "description": "The oneness of all life. Everything is connected in the dance of existence.",
+    "descriptionZh": "所有生命的一体性。万物在存在的舞蹈中相连。",
     "imagePath": "/cards/major-01-existence.jpg"
   },
   {
     "id": 3,
     "name": "Inner Voice",
+    "nameZh": "内在之音",
     "suit": "major",
     "number": 2,
     "description": "Listen to the whisper within. Your inner voice knows the way.",
+    "descriptionZh": "聆听内在的低语。你的内在之音知道路在何方。",
     "imagePath": "/cards/major-02-inner-voice.jpg"
   },
   {
     "id": 4,
     "name": "Creativity",
+    "nameZh": "创造力",
     "suit": "major",
     "number": 3,
     "description": "The flowering of creative energy. Let it flow through you without judgment.",
+    "descriptionZh": "创意能量的绽放。让它无判断地流经你。",
     "imagePath": "/cards/major-03-creativity.jpg"
   },
   {
     "id": 5,
     "name": "The Rebel",
+    "nameZh": "反叛者",
     "suit": "major",
     "number": 4,
     "description": "Standing alone in your truth. The courage to be yourself against all odds.",
+    "descriptionZh": "独自站在你的真理中。勇气使你能够与众不同。",
     "imagePath": "/cards/major-04-the-rebel.jpg"
   },
   {
     "id": 6,
     "name": "No-Thingness",
+    "nameZh": "虚无",
     "suit": "major",
     "number": 5,
     "description": "The void from which all creation springs. Embrace the emptiness.",
+    "descriptionZh": "所有创造源起的空虚。拥抱这个空性。",
     "imagePath": "/cards/major-05-no-thingness.jpg"
   },
   {
     "id": 7,
     "name": "The Lovers",
+    "nameZh": "爱人",
     "suit": "major",
     "number": 6,
     "description": "The meeting of inner masculine and feminine. Wholeness through union.",
+    "descriptionZh": "内在阴阳性的相遇。通过结合达到完整。",
     "imagePath": "/cards/major-06-the-lovers.jpg"
   },
   {
     "id": 8,
     "name": "Awareness",
+    "nameZh": "觉知",
     "suit": "major",
     "number": 7,
     "description": "The witnessing consciousness. Observe without attachment or judgment.",
+    "descriptionZh": "见证意识。观察而不执着或评判。",
     "imagePath": "/cards/major-07-awareness.jpg"
   },
   {
     "id": 9,
     "name": "Courage",
+    "nameZh": "勇气",
     "suit": "major",
     "number": 8,
     "description": "The strength that comes from the heart. Move forward despite fear.",
+    "descriptionZh": "来自内心的力量。尽管恐惧，仍然向前迈进。",
     "imagePath": "/cards/major-08-courage.jpg"
   },
   {
     "id": 10,
     "name": "Aloneness",
+    "nameZh": "独处",
     "suit": "major",
     "number": 9,
     "description": "The beauty of being alone. In solitude, you discover your true self.",
+    "descriptionZh": "独自的美丽。在孤独中，你发现真实的自我。",
     "imagePath": "/cards/major-09-aloneness.jpg"
   },
   {
     "id": 11,
     "name": "Change",
+    "nameZh": "变化",
     "suit": "major",
     "number": 10,
     "description": "The wheel turns. Embrace transformation as the only constant.",
+    "descriptionZh": "轮子转动。拥抱变化为唯一不变的常数。",
     "imagePath": "/cards/major-10-change.jpg"
   },
   {
     "id": 12,
     "name": "Breakthrough",
+    "nameZh": "突破",
     "suit": "major",
     "number": 11,
     "description": "Breaking free from old patterns. A sudden shift in consciousness.",
+    "descriptionZh": "打破旧的模式。意识的突然转变。",
     "imagePath": "/cards/major-11-breakthrough.jpg"
   },
   {
     "id": 13,
     "name": "New Vision",
+    "nameZh": "新的视野",
     "suit": "major",
     "number": 12,
     "description": "Seeing the world with fresh eyes. A new perspective transforms everything.",
+    "descriptionZh": "用新的眼睛看世界。新的视角改变一切。",
     "imagePath": "/cards/major-12-new-vision.jpg"
   },
   {
     "id": 14,
     "name": "Transformation",
+    "nameZh": "蜕变",
     "suit": "major",
     "number": 13,
     "description": "Death of the old, birth of the new. Let go to allow transformation.",
+    "descriptionZh": "旧的死亡，新的诞生。放下以允许蜕变。",
     "imagePath": "/cards/major-13-transformation.jpg"
   },
   {
     "id": 15,
     "name": "Integration",
+    "nameZh": "整合",
     "suit": "major",
     "number": 14,
     "description": "Bringing all parts together into a harmonious whole. Balance and temperance.",
+    "descriptionZh": "将所有部分汇聚成和谐的整体。平衡与适度。",
     "imagePath": "/cards/major-14-integration.jpg"
   },
   {
     "id": 16,
     "name": "Conditioning",
+    "nameZh": "制约",
     "suit": "major",
     "number": 15,
     "description": "The chains of societal programming. Recognize what binds you.",
+    "descriptionZh": "社会编程的枷锁。识别束缚你的东西。",
     "imagePath": "/cards/major-15-conditioning.jpg"
   },
   {
     "id": 17,
     "name": "Thunderbolt",
+    "nameZh": "闪电",
     "suit": "major",
     "number": 16,
     "description": "Sudden awakening that shatters illusions. The tower of beliefs crumbles.",
+    "descriptionZh": "粉碎幻象的突然觉醒。信念的塔倒塌。",
     "imagePath": "/cards/major-16-thunderbolt.jpg"
   },
   {
     "id": 18,
     "name": "Silence",
+    "nameZh": "沉默",
     "suit": "major",
     "number": 17,
     "description": "The stillness beyond words. In silence, truth reveals itself.",
+    "descriptionZh": "超越言语的寂静。在寂默中，真理显露自己。",
     "imagePath": "/cards/major-17-silence.jpg"
   },
   {
     "id": 19,
     "name": "Past Lives",
+    "nameZh": "前世",
     "suit": "major",
     "number": 18,
     "description": "Ancient patterns repeating. Become aware of what you carry from the past.",
+    "descriptionZh": "重复的古老模式。意识到你从过去携带的东西。",
     "imagePath": "/cards/major-18-past-lives.jpg"
   },
   {
     "id": 20,
     "name": "Innocence",
+    "nameZh": "天真",
     "suit": "major",
     "number": 19,
     "description": "The childlike wonder that sees everything fresh. Return to innocence.",
+    "descriptionZh": "以新的眼光看待一切的童心。回归天真。",
     "imagePath": "/cards/major-19-innocence.jpg"
   },
   {
     "id": 21,
     "name": "Beyond Illusion",
+    "nameZh": "超越幻象",
     "suit": "major",
     "number": 20,
     "description": "Awakening from the dream. See through the veil of illusion.",
+    "descriptionZh": "从梦中觉醒。看穿幻象的面纱。",
     "imagePath": "/cards/major-20-beyond-illusion.jpg"
   },
   {
     "id": 22,
     "name": "Completion",
+    "nameZh": "完成",
     "suit": "major",
     "number": 21,
     "description": "The circle is complete. Wholeness and fulfillment are here now.",
+    "descriptionZh": "圆圈已完成。完整性和满足就在现在。",
     "imagePath": "/cards/major-21-completion.jpg"
   },
   {
     "id": 23,
     "name": "Going with the Flow",
+    "nameZh": "顺势而为",
     "suit": "water",
     "number": 1,
     "description": "Surrender to the current of life. Trust where the water takes you.",
+    "descriptionZh": "臣服于生命之流。信任水会将你带往何处。",
     "imagePath": "/cards/water-01-going-with-the-flow.jpg"
   },
   {
     "id": 24,
     "name": "Friendliness",
+    "nameZh": "友善",
     "suit": "water",
     "number": 2,
     "description": "An open heart that embraces all. The warmth of unconditional friendliness.",
+    "descriptionZh": "拥抱所有的开放之心。无条件友善的温暖。",
     "imagePath": "/cards/water-02-friendliness.jpg"
   },
   {
     "id": 25,
     "name": "Celebration",
+    "nameZh": "庆祝",
     "suit": "water",
     "number": 3,
     "description": "Joy overflowing. Every moment is a cause for celebration.",
+    "descriptionZh": "欢乐溢出。每一刻都值得庆祝。",
     "imagePath": "/cards/water-03-celebration.jpg"
   },
   {
     "id": 26,
     "name": "Turning In",
+    "nameZh": "向内转向",
     "suit": "water",
     "number": 4,
     "description": "Going inward to find the source. Meditation and self-reflection.",
+    "descriptionZh": "向内寻找源头。冥想和自我反思。",
     "imagePath": "/cards/water-04-turning-in.jpg"
   },
   {
     "id": 27,
     "name": "Clinging to the Past",
+    "nameZh": "执着过去",
     "suit": "water",
     "number": 5,
     "description": "Holding on to what has already gone. The pain of not letting go.",
+    "descriptionZh": "抓住已经逝去的东西。不放手的痛苦。",
     "imagePath": "/cards/water-05-clinging-to-the-past.jpg"
   },
   {
     "id": 28,
     "name": "The Dream",
+    "nameZh": "梦想",
     "suit": "water",
     "number": 6,
     "description": "Lost in fantasy and projection. Recognize the dream for what it is.",
+    "descriptionZh": "迷失在幻想和投射中。认识到梦想的本质。",
     "imagePath": "/cards/water-06-the-dream.jpg"
   },
   {
     "id": 29,
     "name": "Patience",
+    "nameZh": "耐心",
     "suit": "water",
     "number": 7,
     "description": "Waiting with awareness. Everything unfolds in its own time.",
+    "descriptionZh": "带着觉知而等待。一切按其时间展开。",
     "imagePath": "/cards/water-07-patience.jpg"
   },
   {
     "id": 30,
     "name": "Letting Go",
+    "nameZh": "放下",
     "suit": "water",
     "number": 8,
     "description": "Release your grip on control. Freedom comes through surrender.",
+    "descriptionZh": "释放你对控制的执着。通过臣服获得自由。",
     "imagePath": "/cards/water-08-letting-go.jpg"
   },
   {
     "id": 31,
     "name": "Laziness",
+    "nameZh": "懒惰",
     "suit": "water",
     "number": 9,
     "description": "Stagnation and avoidance. Comfort zones that prevent growth.",
+    "descriptionZh": "停滞和逃避。防止成长的舒适区。",
     "imagePath": "/cards/water-09-laziness.jpg"
   },
   {
     "id": 32,
     "name": "Rebirth",
+    "nameZh": "重生",
     "suit": "water",
     "number": 10,
     "description": "Emerging from the old into something new. A fresh beginning.",
+    "descriptionZh": "从旧的出现到新的东西。崭新的开始。",
     "imagePath": "/cards/water-10-rebirth.jpg"
   },
   {
     "id": 33,
     "name": "Page of Water",
+    "nameZh": "水之侍从",
     "suit": "water",
     "number": 11,
     "description": "Understanding through feeling. The beginning of emotional awareness.",
+    "descriptionZh": "通过感受的理解。感情觉知的开始。",
     "imagePath": "/cards/water-11-page-of-water.jpg"
   },
   {
     "id": 34,
     "name": "Knight of Water",
+    "nameZh": "水之骑士",
     "suit": "water",
     "number": 12,
     "description": "Trust in emotional depth. Diving deep into the waters of feeling.",
+    "descriptionZh": "信任情感的深度。深入感受之水。",
     "imagePath": "/cards/water-12-knight-of-water.jpg"
   },
   {
     "id": 35,
     "name": "Queen of Water",
+    "nameZh": "水之皇后",
     "suit": "water",
     "number": 13,
     "description": "Receptivity and emotional maturity. The grace of flowing acceptance.",
+    "descriptionZh": "接纳和感情成熟。流动接纳的优雅。",
     "imagePath": "/cards/water-13-queen-of-water.jpg"
   },
   {
     "id": 36,
     "name": "King of Water",
+    "nameZh": "水之国王",
     "suit": "water",
     "number": 14,
     "description": "Mastery of emotions. Compassion and healing flow from this place.",
+    "descriptionZh": "对情感的掌握。同情和治愈从这里流出。",
     "imagePath": "/cards/water-14-king-of-water.jpg"
   },
   {
     "id": 37,
     "name": "The Source",
+    "nameZh": "源头",
     "suit": "fire",
     "number": 1,
     "description": "The spark of pure energy. Action arising from the center of being.",
+    "descriptionZh": "纯能量的火花。源自存在中心的行动。",
     "imagePath": "/cards/fire-01-the-source.jpg"
   },
   {
     "id": 38,
     "name": "Possibilities",
+    "nameZh": "可能性",
     "suit": "fire",
     "number": 2,
     "description": "Multiple paths open before you. Choose with awareness.",
+    "descriptionZh": "在你面前打开的多条路径。有意识地选择。",
     "imagePath": "/cards/fire-02-possibilities.jpg"
   },
   {
     "id": 39,
     "name": "Experiencing",
+    "nameZh": "体验",
     "suit": "fire",
     "number": 3,
     "description": "Immerse yourself fully. Life is meant to be experienced, not theorized.",
+    "descriptionZh": "完全沉浸。生活意味着被体验，而不是理论化。",
     "imagePath": "/cards/fire-03-experiencing.jpg"
   },
   {
     "id": 40,
     "name": "Participation",
+    "nameZh": "参与",
     "suit": "fire",
     "number": 4,
     "description": "Dive in wholeheartedly. Engagement with life brings fulfillment.",
+    "descriptionZh": "全心参与。与生活的互动带来满足。",
     "imagePath": "/cards/fire-04-participation.jpg"
   },
   {
     "id": 41,
     "name": "Totality",
+    "nameZh": "总体性",
     "suit": "fire",
     "number": 5,
     "description": "Giving your all to this moment. Nothing held back.",
+    "descriptionZh": "把你所有的给予这一刻。没有保留。",
     "imagePath": "/cards/fire-05-totality.jpg"
   },
   {
     "id": 42,
     "name": "Success",
+    "nameZh": "成功",
     "suit": "fire",
     "number": 6,
     "description": "Achievement through aligned action. The fire of effort bears fruit.",
+    "descriptionZh": "通过调和的行动实现成就。努力的火焰结出果实。",
     "imagePath": "/cards/fire-06-success.jpg"
   },
   {
     "id": 43,
     "name": "Stress",
+    "nameZh": "压力",
     "suit": "fire",
     "number": 7,
     "description": "Pushing too hard. The fire burns when it is not balanced.",
+    "descriptionZh": "用力过猛。火焰不平衡时会燃烧。",
     "imagePath": "/cards/fire-07-stress.jpg"
   },
   {
     "id": 44,
     "name": "Travelling",
+    "nameZh": "旅行",
     "suit": "fire",
     "number": 8,
     "description": "The journey itself is the destination. Keep moving with awareness.",
+    "descriptionZh": "旅程本身是目的地。带着觉知继续前进。",
     "imagePath": "/cards/fire-08-travelling.jpg"
   },
   {
     "id": 45,
     "name": "Exhaustion",
+    "nameZh": "精疲力竭",
     "suit": "fire",
     "number": 9,
     "description": "Burnout from overexertion. Rest is not laziness, it is renewal.",
+    "descriptionZh": "过度劳累的倦怠。休息不是懒惰，而是更新。",
     "imagePath": "/cards/fire-09-exhaustion.jpg"
   },
   {
     "id": 46,
     "name": "Suppression",
+    "nameZh": "压抑",
     "suit": "fire",
     "number": 10,
     "description": "Holding down the fire within. What is suppressed will eventually erupt.",
+    "descriptionZh": "压抑内心的火焰。被压抑的东西最终会爆发。",
     "imagePath": "/cards/fire-10-suppression.jpg"
   },
   {
     "id": 47,
     "name": "Page of Fire",
+    "nameZh": "火之侍从",
     "suit": "fire",
     "number": 11,
     "description": "Playful experimentation with action. The spark of new ventures.",
+    "descriptionZh": "用行动进行有趣的实验。新冒险的火花。",
     "imagePath": "/cards/fire-11-page-of-fire.jpg"
   },
   {
     "id": 48,
     "name": "Knight of Fire",
+    "nameZh": "火之骑士",
     "suit": "fire",
     "number": 12,
     "description": "Passionate pursuit. Charging forward with fiery determination.",
+    "descriptionZh": "充满热情的追求。带着火热的决心向前冲。",
     "imagePath": "/cards/fire-12-knight-of-fire.jpg"
   },
   {
     "id": 49,
     "name": "Queen of Fire",
+    "nameZh": "火之皇后",
     "suit": "fire",
     "number": 13,
     "description": "Sharing your flame generously. Warmth and creative power.",
+    "descriptionZh": "慷慨地分享你的火焰。温暖和创意力量。",
     "imagePath": "/cards/fire-13-queen-of-fire.jpg"
   },
   {
     "id": 50,
     "name": "King of Fire",
+    "nameZh": "火之国王",
     "suit": "fire",
     "number": 14,
     "description": "Mastery of will and action. The leader who inspires through example.",
+    "descriptionZh": "对意志和行动的掌握。通过榜样鼓舞他人的领导者。",
     "imagePath": "/cards/fire-14-king-of-fire.jpg"
   },
   {
     "id": 51,
     "name": "Consciousness",
+    "nameZh": "意识",
     "suit": "clouds",
     "number": 1,
     "description": "Pure awareness without content. The clear sky behind the clouds.",
+    "descriptionZh": "没有内容的纯意识。云后的清晰天空。",
     "imagePath": "/cards/clouds-01-consciousness.jpg"
   },
   {
     "id": 52,
     "name": "Schizophrenia",
+    "nameZh": "精神分裂",
     "suit": "clouds",
     "number": 2,
     "description": "The divided mind. Inner conflict between opposing thoughts.",
+    "descriptionZh": "分裂的心灵。相反思想之间的内在冲突。",
     "imagePath": "/cards/clouds-02-schizophrenia.jpg"
   },
   {
     "id": 53,
     "name": "Ice-olation",
+    "nameZh": "冰冷隔离",
     "suit": "clouds",
     "number": 3,
     "description": "Frozen in mental separation. The cold loneliness of the thinking mind.",
+    "descriptionZh": "在心智分离中冻结。思考心灵的冷漠孤独。",
     "imagePath": "/cards/clouds-03-ice-olation.jpg"
   },
   {
     "id": 54,
     "name": "Postponement",
+    "nameZh": "延迟",
     "suit": "clouds",
     "number": 4,
     "description": "Delaying what needs to be done. The mind creates endless reasons to wait.",
+    "descriptionZh": "延迟需要做的事情。心灵制造无尽的等待理由。",
     "imagePath": "/cards/clouds-04-postponement.jpg"
   },
   {
     "id": 55,
     "name": "Comparison",
+    "nameZh": "比较",
     "suit": "clouds",
     "number": 5,
     "description": "Measuring yourself against others. The mind's game of more and less.",
+    "descriptionZh": "把自己与他人进行衡量。心灵的'更多'和'更少'游戏。",
     "imagePath": "/cards/clouds-05-comparison.jpg"
   },
   {
     "id": 56,
     "name": "The Burden",
+    "nameZh": "负担",
     "suit": "clouds",
     "number": 6,
     "description": "Carrying the weight of unnecessary thoughts. Put down what isn't yours.",
+    "descriptionZh": "携带不必要的思想的重量。放下不属于你的东西。",
     "imagePath": "/cards/clouds-06-the-burden.jpg"
   },
   {
     "id": 57,
     "name": "Politics",
+    "nameZh": "政治",
     "suit": "clouds",
     "number": 7,
     "description": "Mind games and manipulation. See through the strategies of the ego.",
+    "descriptionZh": "心灵游戏和操纵。看中自我策略。",
     "imagePath": "/cards/clouds-07-politics.jpg"
   },
   {
     "id": 58,
     "name": "Guilt",
+    "nameZh": "内疚",
     "suit": "clouds",
     "number": 8,
     "description": "Self-punishment through the mind. Question the judgments you carry.",
+    "descriptionZh": "通过心灵的自我惩罚。质疑你携带的判断。",
     "imagePath": "/cards/clouds-08-guilt.jpg"
   },
   {
     "id": 59,
     "name": "Sorrow",
+    "nameZh": "悲伤",
     "suit": "clouds",
     "number": 9,
     "description": "Pain held in the mind. Allow yourself to grieve, then release.",
+    "descriptionZh": "心灵中的痛苦。允许自己悲伤，然后释放。",
     "imagePath": "/cards/clouds-09-sorrow.jpg"
   },
   {
     "id": 60,
     "name": "Mind",
+    "nameZh": "心智",
     "suit": "clouds",
     "number": 10,
     "description": "The endless chatter of thoughts. Find the silence between the words.",
+    "descriptionZh": "无尽的思想喋喋不休。找到言语之间的寂静。",
     "imagePath": "/cards/clouds-10-mind.jpg"
   },
   {
     "id": 61,
     "name": "Page of Clouds",
+    "nameZh": "云之侍从",
     "suit": "clouds",
     "number": 11,
     "description": "Curiosity of the intellect. The first steps in understanding the mind.",
+    "descriptionZh": "智力的好奇心。理解心灵的第一步。",
     "imagePath": "/cards/clouds-11-page-of-clouds.jpg"
   },
   {
     "id": 62,
     "name": "Knight of Clouds",
+    "nameZh": "云之骑士",
     "suit": "clouds",
     "number": 12,
     "description": "The warrior of thought. Cutting through confusion with clarity.",
+    "descriptionZh": "思想的战士。用清晰切穿混乱。",
     "imagePath": "/cards/clouds-12-knight-of-clouds.jpg"
   },
   {
     "id": 63,
     "name": "Queen of Clouds",
+    "nameZh": "云之皇后",
     "suit": "clouds",
     "number": 13,
     "description": "Intellectual mastery tempered by intuition. The wise mind.",
+    "descriptionZh": "由直觉调和的知识掌握。聪明的心灵。",
     "imagePath": "/cards/clouds-13-queen-of-clouds.jpg"
   },
   {
     "id": 64,
     "name": "King of Clouds",
+    "nameZh": "云之国王",
     "suit": "clouds",
     "number": 14,
     "description": "Control and analysis. The mind that seeks to understand everything.",
+    "descriptionZh": "控制和分析。试图理解一切的心灵。",
     "imagePath": "/cards/clouds-14-king-of-clouds.jpg"
   },
   {
     "id": 65,
     "name": "Maturity",
+    "nameZh": "成熟",
     "suit": "rainbows",
     "number": 1,
     "description": "The integration of all aspects of being. A grounded wholeness.",
+    "descriptionZh": "存在各个方面的整合。看似扎根的完整性。",
     "imagePath": "/cards/rainbows-01-maturity.jpg"
   },
   {
     "id": 66,
     "name": "Moment to Moment",
+    "nameZh": "时刻到时刻",
     "suit": "rainbows",
     "number": 2,
     "description": "Living in the present. Each moment is complete in itself.",
+    "descriptionZh": "活在当下。每一刻都自足完整。",
     "imagePath": "/cards/rainbows-02-moment-to-moment.jpg"
   },
   {
     "id": 67,
     "name": "Guidance",
+    "nameZh": "指引",
     "suit": "rainbows",
     "number": 3,
     "description": "Trusting the light within. Follow the thread of your own wisdom.",
+    "descriptionZh": "信任内在的光。跟随自己智慧的线索。",
     "imagePath": "/cards/rainbows-03-guidance.jpg"
   },
   {
     "id": 68,
     "name": "The Miser",
+    "nameZh": "守财奴",
     "suit": "rainbows",
     "number": 4,
     "description": "Hoarding energy and resources. Fear of scarcity blocks abundance.",
+    "descriptionZh": "囤积能量和资源。稀缺恐惧阻挡丰盛。",
     "imagePath": "/cards/rainbows-04-the-miser.jpg"
   },
   {
     "id": 69,
     "name": "The Outsider",
+    "nameZh": "局外人",
     "suit": "rainbows",
     "number": 5,
     "description": "Feeling separate from the whole. The illusion of not belonging.",
+    "descriptionZh": "感觉从整体分离。不属于的幻象。",
     "imagePath": "/cards/rainbows-05-the-outsider.jpg"
   },
   {
     "id": 70,
     "name": "Compromise",
+    "nameZh": "妥协",
     "suit": "rainbows",
     "number": 6,
     "description": "Meeting in the middle. Finding harmony without losing yourself.",
+    "descriptionZh": "在中间相遇。找到和谐而不失去自己。",
     "imagePath": "/cards/rainbows-06-compromise.jpg"
   },
   {
     "id": 71,
     "name": "Patience",
+    "nameZh": "耐心",
     "suit": "rainbows",
     "number": 7,
     "description": "Grounded waiting. Trust in the timing of the earth.",
+    "descriptionZh": "扎根的等待。信任大地的时间。",
     "imagePath": "/cards/rainbows-07-patience.jpg"
   },
   {
     "id": 72,
     "name": "Ordinariness",
+    "nameZh": "平凡",
     "suit": "rainbows",
     "number": 8,
     "description": "The sacred in the mundane. Enlightenment is chopping wood, carrying water.",
+    "descriptionZh": "凡俗中的神圣。开悟是砍柴，挑水。",
     "imagePath": "/cards/rainbows-08-ordinariness.jpg"
   },
   {
     "id": 73,
     "name": "Ripeness",
+    "nameZh": "成熟",
     "suit": "rainbows",
     "number": 9,
     "description": "Everything in its season. You are ready, even if you don't feel it.",
+    "descriptionZh": "万物各季。你已准备，即使你感觉不到。",
     "imagePath": "/cards/rainbows-09-ripeness.jpg"
   },
   {
     "id": 74,
     "name": "We Are the World",
+    "nameZh": "我们就是世界",
     "suit": "rainbows",
     "number": 10,
     "description": "Unity and interconnectedness. The individual dissolves into the whole.",
+    "descriptionZh": "统一和相互联系。个人融入整体。",
     "imagePath": "/cards/rainbows-10-we-are-the-world.jpg"
   },
   {
     "id": 75,
     "name": "Page of Rainbows",
+    "nameZh": "彩虹之侍从",
     "suit": "rainbows",
     "number": 11,
     "description": "Playful exploration of the physical world. Beginner's wonder.",
+    "descriptionZh": "有趣地探索物质世界。初学者的奇迹。",
     "imagePath": "/cards/rainbows-11-page-of-rainbows.jpg"
   },
   {
     "id": 76,
     "name": "Knight of Rainbows",
+    "nameZh": "彩虹之骑士",
     "suit": "rainbows",
     "number": 12,
     "description": "Grounded adventure. Exploring the world with steady presence.",
+    "descriptionZh": "踏实的冒险。以稳定的存在探索世界。",
     "imagePath": "/cards/rainbows-12-knight-of-rainbows.jpg"
   },
   {
     "id": 77,
     "name": "Queen of Rainbows",
+    "nameZh": "彩虹之皇后",
     "suit": "rainbows",
     "number": 13,
     "description": "Earthly abundance and nurturing. The flowering of material and spiritual richness.",
+    "descriptionZh": "尘世丰饶和养育。物质和精神丰富的绽放。",
     "imagePath": "/cards/rainbows-13-queen-of-rainbows.jpg"
   },
   {
     "id": 78,
     "name": "King of Rainbows",
+    "nameZh": "彩虹之国王",
     "suit": "rainbows",
     "number": 14,
     "description": "Mastery of the physical realm. Grounded wisdom and generous abundance.",
+    "descriptionZh": "对物质领域的掌握。扎根的智慧和慷慨的丰盛。",
     "imagePath": "/cards/rainbows-14-king-of-rainbows.jpg"
   }
 ]

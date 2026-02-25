@@ -54,17 +54,30 @@ export default function Card({
     [onToggleRotation]
   );
 
-  const suitLabel =
-    card.suit === "master"
-      ? "✦"
-      : card.suit === "major"
-      ? `${card.number}`
-      : `${card.suit} ${card.number}`;
+  const suitLabelMap = {
+    master: "✦",
+    major: `${card.number}`,
+    water: `水 ${card.number}`,
+    fire: `火 ${card.number}`,
+    clouds: `云 ${card.number}`,
+    rainbows: `彩虹 ${card.number}`,
+  };
+
+  const suitLabel = suitLabelMap[card.suit] || `${card.suit} ${card.number}`;
 
   return (
     <motion.div
       className="absolute cursor-grab active:cursor-grabbing select-none touch-none"
-      style={{ zIndex, top: 0, left: 0 }}
+      initial={{ x: card.x, y: card.y }}
+      animate={{
+        rotate: rotation,
+        scale: isDragging ? 1.06 : 1,
+      }}
+      style={{
+        zIndex,
+        x: card.x,
+        y: card.y,
+      }}
       drag
       dragConstraints={dragConstraints}
       dragElastic={0.05}
@@ -73,21 +86,18 @@ export default function Card({
       onDragEnd={handleDragEnd}
       onPointerDown={handlePointerDown}
       onDoubleClick={handleDoubleClick}
-      animate={{
-        rotate: rotation,
-        scale: isDragging ? 1.06 : 1,
-      }}
       transition={{ type: "spring", stiffness: 300, damping: 25 }}
       whileDrag={{
         boxShadow: "0 25px 50px rgba(0,0,0,0.45)",
       }}
+      whileHover={!isDragging ? { scale: 2 } : {}}
       onHoverStart={() => setShowInfo(true)}
       onHoverEnd={() => setShowInfo(false)}
     >
       {/* Card body */}
       <div
         className={`
-          relative w-28 sm:w-32 md:w-36 aspect-[2/3] rounded-lg overflow-hidden
+          relative w-36 aspect-[2/3] rounded-lg overflow-hidden
           border border-white/10 bg-zen-surface
           transition-shadow duration-300 ease-in-out
           ${isDragging ? "shadow-2xl" : "shadow-md shadow-black/30"}
@@ -97,8 +107,9 @@ export default function Card({
         {!imgError ? (
           <img
             src={card.imagePath}
-            alt={card.name}
-            className="w-full h-full object-cover pointer-events-none"
+            alt={card.nameZh}
+            className="w-full h-full object-cover pointer-events-none antialiased"
+            style={{ imageRendering: "crisp-edges" }}
             draggable={false}
             onError={() => setImgError(true)}
           />
@@ -113,21 +124,12 @@ export default function Card({
               {card.suit}
             </div>
             <div className="font-serif text-sm sm:text-base text-center text-zen-accent leading-tight mb-1">
-              {card.name}
+              {card.nameZh}
             </div>
             {card.suit !== "master" && (
               <div className="text-zen-muted text-[0.65rem]">{suitLabel}</div>
             )}
             <div className="absolute inset-0 border-2 border-zen-accent/20 rounded-lg pointer-events-none" />
-          </div>
-        )}
-
-        {/* Bottom label overlay (only on real images) */}
-        {!imgError && (
-          <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent px-2 py-1.5">
-            <p className="font-serif text-[0.7rem] sm:text-xs text-white/90 text-center truncate leading-tight">
-              {card.name}
-            </p>
           </div>
         )}
 
@@ -140,7 +142,7 @@ export default function Card({
             e.stopPropagation();
             onRemove();
           }}
-          title="Return to deck"
+          title="返回牌堆"
         >
           ✕
         </button>
@@ -154,9 +156,9 @@ export default function Card({
           exit={{ opacity: 0, y: 6 }}
           className="absolute -bottom-16 left-1/2 -translate-x-1/2 w-48 bg-zen-surface/95 backdrop-blur border border-white/10 rounded-md px-3 py-2 pointer-events-none z-50"
         >
-          <p className="font-serif text-xs text-zen-accent">{card.name}</p>
+          <p className="font-serif text-xs text-zen-accent">{card.nameZh}</p>
           <p className="text-[0.6rem] text-zen-muted leading-snug mt-0.5">
-            {card.description}
+            {card.descriptionZh}
           </p>
         </motion.div>
       )}

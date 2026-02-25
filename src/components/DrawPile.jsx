@@ -49,7 +49,7 @@ export default function DrawPile({ remaining, onDeal }) {
       {/* Counter badge */}
       <div className="flex items-center gap-1.5">
         <span className="text-zen-muted text-xs font-light tracking-wide">
-          {isEmpty ? "Deck empty" : "Draw"}
+          {isEmpty ? "牌堆已空" : "抽牌"}
         </span>
         {!isEmpty && (
           <span className="bg-zen-accent/20 text-zen-accent text-[0.65rem] font-medium px-1.5 py-0.5 rounded-full">

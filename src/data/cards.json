@@ -1,0 +1,634 @@
+[
+  {
+    "id": 0,
+    "name": "The Master",
+    "suit": "master",
+    "number": 0,
+    "description": "The transcendence of all dualities. The Master represents the ultimate flowering of consciousness.",
+    "imagePath": "/cards/the-master.jpg"
+  },
+  {
+    "id": 1,
+    "name": "The Fool",
+    "suit": "major",
+    "number": 0,
+    "description": "A leap into the unknown. Trust and innocence guide the way forward.",
+    "imagePath": "/cards/major-00-the-fool.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Existence",
+    "suit": "major",
+    "number": 1,
+    "description": "The oneness of all life. Everything is connected in the dance of existence.",
+    "imagePath": "/cards/major-01-existence.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Inner Voice",
+    "suit": "major",
+    "number": 2,
+    "description": "Listen to the whisper within. Your inner voice knows the way.",
+    "imagePath": "/cards/major-02-inner-voice.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Creativity",
+    "suit": "major",
+    "number": 3,
+    "description": "The flowering of creative energy. Let it flow through you without judgment.",
+    "imagePath": "/cards/major-03-creativity.jpg"
+  },
+  {
+    "id": 5,
+    "name": "The Rebel",
+    "suit": "major",
+    "number": 4,
+    "description": "Standing alone in your truth. The courage to be yourself against all odds.",
+    "imagePath": "/cards/major-04-the-rebel.jpg"
+  },
+  {
+    "id": 6,
+    "name": "No-Thingness",
+    "suit": "major",
+    "number": 5,
+    "description": "The void from which all creation springs. Embrace the emptiness.",
+    "imagePath": "/cards/major-05-no-thingness.jpg"
+  },
+  {
+    "id": 7,
+    "name": "The Lovers",
+    "suit": "major",
+    "number": 6,
+    "description": "The meeting of inner masculine and feminine. Wholeness through union.",
+    "imagePath": "/cards/major-06-the-lovers.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Awareness",
+    "suit": "major",
+    "number": 7,
+    "description": "The witnessing consciousness. Observe without attachment or judgment.",
+    "imagePath": "/cards/major-07-awareness.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Courage",
+    "suit": "major",
+    "number": 8,
+    "description": "The strength that comes from the heart. Move forward despite fear.",
+    "imagePath": "/cards/major-08-courage.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Aloneness",
+    "suit": "major",
+    "number": 9,
+    "description": "The beauty of being alone. In solitude, you discover your true self.",
+    "imagePath": "/cards/major-09-aloneness.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Change",
+    "suit": "major",
+    "number": 10,
+    "description": "The wheel turns. Embrace transformation as the only constant.",
+    "imagePath": "/cards/major-10-change.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Breakthrough",
+    "suit": "major",
+    "number": 11,
+    "description": "Breaking free from old patterns. A sudden shift in consciousness.",
+    "imagePath": "/cards/major-11-breakthrough.jpg"
+  },
+  {
+    "id": 13,
+    "name": "New Vision",
+    "suit": "major",
+    "number": 12,
+    "description": "Seeing the world with fresh eyes. A new perspective transforms everything.",
+    "imagePath": "/cards/major-12-new-vision.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Transformation",
+    "suit": "major",
+    "number": 13,
+    "description": "Death of the old, birth of the new. Let go to allow transformation.",
+    "imagePath": "/cards/major-13-transformation.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Integration",
+    "suit": "major",
+    "number": 14,
+    "description": "Bringing all parts together into a harmonious whole. Balance and temperance.",
+    "imagePath": "/cards/major-14-integration.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Conditioning",
+    "suit": "major",
+    "number": 15,
+    "description": "The chains of societal programming. Recognize what binds you.",
+    "imagePath": "/cards/major-15-conditioning.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Thunderbolt",
+    "suit": "major",
+    "number": 16,
+    "description": "Sudden awakening that shatters illusions. The tower of beliefs crumbles.",
+    "imagePath": "/cards/major-16-thunderbolt.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Silence",
+    "suit": "major",
+    "number": 17,
+    "description": "The stillness beyond words. In silence, truth reveals itself.",
+    "imagePath": "/cards/major-17-silence.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Past Lives",
+    "suit": "major",
+    "number": 18,
+    "description": "Ancient patterns repeating. Become aware of what you carry from the past.",
+    "imagePath": "/cards/major-18-past-lives.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Innocence",
+    "suit": "major",
+    "number": 19,
+    "description": "The childlike wonder that sees everything fresh. Return to innocence.",
+    "imagePath": "/cards/major-19-innocence.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Beyond Illusion",
+    "suit": "major",
+    "number": 20,
+    "description": "Awakening from the dream. See through the veil of illusion.",
+    "imagePath": "/cards/major-20-beyond-illusion.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Completion",
+    "suit": "major",
+    "number": 21,
+    "description": "The circle is complete. Wholeness and fulfillment are here now.",
+    "imagePath": "/cards/major-21-completion.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Going with the Flow",
+    "suit": "water",
+    "number": 1,
+    "description": "Surrender to the current of life. Trust where the water takes you.",
+    "imagePath": "/cards/water-01-going-with-the-flow.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Friendliness",
+    "suit": "water",
+    "number": 2,
+    "description": "An open heart that embraces all. The warmth of unconditional friendliness.",
+    "imagePath": "/cards/water-02-friendliness.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Celebration",
+    "suit": "water",
+    "number": 3,
+    "description": "Joy overflowing. Every moment is a cause for celebration.",
+    "imagePath": "/cards/water-03-celebration.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Turning In",
+    "suit": "water",
+    "number": 4,
+    "description": "Going inward to find the source. Meditation and self-reflection.",
+    "imagePath": "/cards/water-04-turning-in.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Clinging to the Past",
+    "suit": "water",
+    "number": 5,
+    "description": "Holding on to what has already gone. The pain of not letting go.",
+    "imagePath": "/cards/water-05-clinging-to-the-past.jpg"
+  },
+  {
+    "id": 28,
+    "name": "The Dream",
+    "suit": "water",
+    "number": 6,
+    "description": "Lost in fantasy and projection. Recognize the dream for what it is.",
+    "imagePath": "/cards/water-06-the-dream.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Patience",
+    "suit": "water",
+    "number": 7,
+    "description": "Waiting with awareness. Everything unfolds in its own time.",
+    "imagePath": "/cards/water-07-patience.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Letting Go",
+    "suit": "water",
+    "number": 8,
+    "description": "Release your grip on control. Freedom comes through surrender.",
+    "imagePath": "/cards/water-08-letting-go.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Laziness",
+    "suit": "water",
+    "number": 9,
+    "description": "Stagnation and avoidance. Comfort zones that prevent growth.",
+    "imagePath": "/cards/water-09-laziness.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Rebirth",
+    "suit": "water",
+    "number": 10,
+    "description": "Emerging from the old into something new. A fresh beginning.",
+    "imagePath": "/cards/water-10-rebirth.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Page of Water",
+    "suit": "water",
+    "number": 11,
+    "description": "Understanding through feeling. The beginning of emotional awareness.",
+    "imagePath": "/cards/water-11-page-of-water.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Knight of Water",
+    "suit": "water",
+    "number": 12,
+    "description": "Trust in emotional depth. Diving deep into the waters of feeling.",
+    "imagePath": "/cards/water-12-knight-of-water.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Queen of Water",
+    "suit": "water",
+    "number": 13,
+    "description": "Receptivity and emotional maturity. The grace of flowing acceptance.",
+    "imagePath": "/cards/water-13-queen-of-water.jpg"
+  },
+  {
+    "id": 36,
+    "name": "King of Water",
+    "suit": "water",
+    "number": 14,
+    "description": "Mastery of emotions. Compassion and healing flow from this place.",
+    "imagePath": "/cards/water-14-king-of-water.jpg"
+  },
+  {
+    "id": 37,
+    "name": "The Source",
+    "suit": "fire",
+    "number": 1,
+    "description": "The spark of pure energy. Action arising from the center of being.",
+    "imagePath": "/cards/fire-01-the-source.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Possibilities",
+    "suit": "fire",
+    "number": 2,
+    "description": "Multiple paths open before you. Choose with awareness.",
+    "imagePath": "/cards/fire-02-possibilities.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Experiencing",
+    "suit": "fire",
+    "number": 3,
+    "description": "Immerse yourself fully. Life is meant to be experienced, not theorized.",
+    "imagePath": "/cards/fire-03-experiencing.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Participation",
+    "suit": "fire",
+    "number": 4,
+    "description": "Dive in wholeheartedly. Engagement with life brings fulfillment.",
+    "imagePath": "/cards/fire-04-participation.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Totality",
+    "suit": "fire",
+    "number": 5,
+    "description": "Giving your all to this moment. Nothing held back.",
+    "imagePath": "/cards/fire-05-totality.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Success",
+    "suit": "fire",
+    "number": 6,
+    "description": "Achievement through aligned action. The fire of effort bears fruit.",
+    "imagePath": "/cards/fire-06-success.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Stress",
+    "suit": "fire",
+    "number": 7,
+    "description": "Pushing too hard. The fire burns when it is not balanced.",
+    "imagePath": "/cards/fire-07-stress.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Travelling",
+    "suit": "fire",
+    "number": 8,
+    "description": "The journey itself is the destination. Keep moving with awareness.",
+    "imagePath": "/cards/fire-08-travelling.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Exhaustion",
+    "suit": "fire",
+    "number": 9,
+    "description": "Burnout from overexertion. Rest is not laziness, it is renewal.",
+    "imagePath": "/cards/fire-09-exhaustion.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Suppression",
+    "suit": "fire",
+    "number": 10,
+    "description": "Holding down the fire within. What is suppressed will eventually erupt.",
+    "imagePath": "/cards/fire-10-suppression.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Page of Fire",
+    "suit": "fire",
+    "number": 11,
+    "description": "Playful experimentation with action. The spark of new ventures.",
+    "imagePath": "/cards/fire-11-page-of-fire.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Knight of Fire",
+    "suit": "fire",
+    "number": 12,
+    "description": "Passionate pursuit. Charging forward with fiery determination.",
+    "imagePath": "/cards/fire-12-knight-of-fire.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Queen of Fire",
+    "suit": "fire",
+    "number": 13,
+    "description": "Sharing your flame generously. Warmth and creative power.",
+    "imagePath": "/cards/fire-13-queen-of-fire.jpg"
+  },
+  {
+    "id": 50,
+    "name": "King of Fire",
+    "suit": "fire",
+    "number": 14,
+    "description": "Mastery of will and action. The leader who inspires through example.",
+    "imagePath": "/cards/fire-14-king-of-fire.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Consciousness",
+    "suit": "clouds",
+    "number": 1,
+    "description": "Pure awareness without content. The clear sky behind the clouds.",
+    "imagePath": "/cards/clouds-01-consciousness.jpg"
+  },
+  {
+    "id": 52,
+    "name": "Schizophrenia",
+    "suit": "clouds",
+    "number": 2,
+    "description": "The divided mind. Inner conflict between opposing thoughts.",
+    "imagePath": "/cards/clouds-02-schizophrenia.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Ice-olation",
+    "suit": "clouds",
+    "number": 3,
+    "description": "Frozen in mental separation. The cold loneliness of the thinking mind.",
+    "imagePath": "/cards/clouds-03-ice-olation.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Postponement",
+    "suit": "clouds",
+    "number": 4,
+    "description": "Delaying what needs to be done. The mind creates endless reasons to wait.",
+    "imagePath": "/cards/clouds-04-postponement.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Comparison",
+    "suit": "clouds",
+    "number": 5,
+    "description": "Measuring yourself against others. The mind's game of more and less.",
+    "imagePath": "/cards/clouds-05-comparison.jpg"
+  },
+  {
+    "id": 56,
+    "name": "The Burden",
+    "suit": "clouds",
+    "number": 6,
+    "description": "Carrying the weight of unnecessary thoughts. Put down what isn't yours.",
+    "imagePath": "/cards/clouds-06-the-burden.jpg"
+  },
+  {
+    "id": 57,
+    "name": "Politics",
+    "suit": "clouds",
+    "number": 7,
+    "description": "Mind games and manipulation. See through the strategies of the ego.",
+    "imagePath": "/cards/clouds-07-politics.jpg"
+  },
+  {
+    "id": 58,
+    "name": "Guilt",
+    "suit": "clouds",
+    "number": 8,
+    "description": "Self-punishment through the mind. Question the judgments you carry.",
+    "imagePath": "/cards/clouds-08-guilt.jpg"
+  },
+  {
+    "id": 59,
+    "name": "Sorrow",
+    "suit": "clouds",
+    "number": 9,
+    "description": "Pain held in the mind. Allow yourself to grieve, then release.",
+    "imagePath": "/cards/clouds-09-sorrow.jpg"
+  },
+  {
+    "id": 60,
+    "name": "Mind",
+    "suit": "clouds",
+    "number": 10,
+    "description": "The endless chatter of thoughts. Find the silence between the words.",
+    "imagePath": "/cards/clouds-10-mind.jpg"
+  },
+  {
+    "id": 61,
+    "name": "Page of Clouds",
+    "suit": "clouds",
+    "number": 11,
+    "description": "Curiosity of the intellect. The first steps in understanding the mind.",
+    "imagePath": "/cards/clouds-11-page-of-clouds.jpg"
+  },
+  {
+    "id": 62,
+    "name": "Knight of Clouds",
+    "suit": "clouds",
+    "number": 12,
+    "description": "The warrior of thought. Cutting through confusion with clarity.",
+    "imagePath": "/cards/clouds-12-knight-of-clouds.jpg"
+  },
+  {
+    "id": 63,
+    "name": "Queen of Clouds",
+    "suit": "clouds",
+    "number": 13,
+    "description": "Intellectual mastery tempered by intuition. The wise mind.",
+    "imagePath": "/cards/clouds-13-queen-of-clouds.jpg"
+  },
+  {
+    "id": 64,
+    "name": "King of Clouds",
+    "suit": "clouds",
+    "number": 14,
+    "description": "Control and analysis. The mind that seeks to understand everything.",
+    "imagePath": "/cards/clouds-14-king-of-clouds.jpg"
+  },
+  {
+    "id": 65,
+    "name": "Maturity",
+    "suit": "rainbows",
+    "number": 1,
+    "description": "The integration of all aspects of being. A grounded wholeness.",
+    "imagePath": "/cards/rainbows-01-maturity.jpg"
+  },
+  {
+    "id": 66,
+    "name": "Moment to Moment",
+    "suit": "rainbows",
+    "number": 2,
+    "description": "Living in the present. Each moment is complete in itself.",
+    "imagePath": "/cards/rainbows-02-moment-to-moment.jpg"
+  },
+  {
+    "id": 67,
+    "name": "Guidance",
+    "suit": "rainbows",
+    "number": 3,
+    "description": "Trusting the light within. Follow the thread of your own wisdom.",
+    "imagePath": "/cards/rainbows-03-guidance.jpg"
+  },
+  {
+    "id": 68,
+    "name": "The Miser",
+    "suit": "rainbows",
+    "number": 4,
+    "description": "Hoarding energy and resources. Fear of scarcity blocks abundance.",
+    "imagePath": "/cards/rainbows-04-the-miser.jpg"
+  },
+  {
+    "id": 69,
+    "name": "The Outsider",
+    "suit": "rainbows",
+    "number": 5,
+    "description": "Feeling separate from the whole. The illusion of not belonging.",
+    "imagePath": "/cards/rainbows-05-the-outsider.jpg"
+  },
+  {
+    "id": 70,
+    "name": "Compromise",
+    "suit": "rainbows",
+    "number": 6,
+    "description": "Meeting in the middle. Finding harmony without losing yourself.",
+    "imagePath": "/cards/rainbows-06-compromise.jpg"
+  },
+  {
+    "id": 71,
+    "name": "Patience",
+    "suit": "rainbows",
+    "number": 7,
+    "description": "Grounded waiting. Trust in the timing of the earth.",
+    "imagePath": "/cards/rainbows-07-patience.jpg"
+  },
+  {
+    "id": 72,
+    "name": "Ordinariness",
+    "suit": "rainbows",
+    "number": 8,
+    "description": "The sacred in the mundane. Enlightenment is chopping wood, carrying water.",
+    "imagePath": "/cards/rainbows-08-ordinariness.jpg"
+  },
+  {
+    "id": 73,
+    "name": "Ripeness",
+    "suit": "rainbows",
+    "number": 9,
+    "description": "Everything in its season. You are ready, even if you don't feel it.",
+    "imagePath": "/cards/rainbows-09-ripeness.jpg"
+  },
+  {
+    "id": 74,
+    "name": "We Are the World",
+    "suit": "rainbows",
+    "number": 10,
+    "description": "Unity and interconnectedness. The individual dissolves into the whole.",
+    "imagePath": "/cards/rainbows-10-we-are-the-world.jpg"
+  },
+  {
+    "id": 75,
+    "name": "Page of Rainbows",
+    "suit": "rainbows",
+    "number": 11,
+    "description": "Playful exploration of the physical world. Beginner's wonder.",
+    "imagePath": "/cards/rainbows-11-page-of-rainbows.jpg"
+  },
+  {
+    "id": 76,
+    "name": "Knight of Rainbows",
+    "suit": "rainbows",
+    "number": 12,
+    "description": "Grounded adventure. Exploring the world with steady presence.",
+    "imagePath": "/cards/rainbows-12-knight-of-rainbows.jpg"
+  },
+  {
+    "id": 77,
+    "name": "Queen of Rainbows",
+    "suit": "rainbows",
+    "number": 13,
+    "description": "Earthly abundance and nurturing. The flowering of material and spiritual richness.",
+    "imagePath": "/cards/rainbows-13-queen-of-rainbows.jpg"
+  },
+  {
+    "id": 78,
+    "name": "King of Rainbows",
+    "suit": "rainbows",
+    "number": 14,
+    "description": "Mastery of the physical realm. Grounded wisdom and generous abundance.",
+    "imagePath": "/cards/rainbows-14-king-of-rainbows.jpg"
+  }
+]

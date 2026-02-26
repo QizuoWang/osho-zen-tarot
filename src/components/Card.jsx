@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { useState, useCallback } from "react";
+import { useState, useCallback, useRef } from "react";
 
 // Suit badge colors
 const suitColors = {
@@ -22,11 +22,14 @@ export default function Card({
   dragConstraints,
 }) {
   const [isDragging, setIsDragging] = useState(false);
-  const [showInfo, setShowInfo] = useState(false);
+  const [wasDragging, setWasDragging] = useState(false);
   const [imgError, setImgError] = useState(false);
+  const [isZoomed, setIsZoomed] = useState(false);
+  const clickTimer = useRef(null);
 
   const handleDragStart = useCallback(() => {
     setIsDragging(true);
+    setWasDragging(true);
     onBringToFront();
   }, [onBringToFront]);
 
@@ -46,12 +49,38 @@ export default function Card({
     [onBringToFront]
   );
 
+  const handleClick = useCallback(
+    (e) => {
+      e.stopPropagation();
+      if (wasDragging) {
+        setWasDragging(false);
+        return;
+      }
+      // Clear any previous pending click so only the last one survives
+      if (clickTimer.current) {
+        clearTimeout(clickTimer.current);
+        clickTimer.current = null;
+      }
+      // Delay single-click action so double-click can cancel it
+      clickTimer.current = setTimeout(() => {
+        clickTimer.current = null;
+        onToggleRotation();
+      }, 250);
+    },
+    [onToggleRotation, wasDragging]
+  );
+
   const handleDoubleClick = useCallback(
     (e) => {
       e.stopPropagation();
-      onToggleRotation();
+      // Cancel pending single-click rotation
+      if (clickTimer.current) {
+        clearTimeout(clickTimer.current);
+        clickTimer.current = null;
+      }
+      setIsZoomed((z) => !z);
     },
-    [onToggleRotation]
+    []
   );
 
   const suitLabelMap = {
@@ -71,7 +100,7 @@ export default function Card({
       initial={{ x: card.x, y: card.y }}
       animate={{
         rotate: rotation,
-        scale: isDragging ? 1.06 : 1,
+        scale: isDragging ? 1.06 : isZoomed ? 2 : 1,
       }}
       style={{
         zIndex,
@@ -85,14 +114,12 @@ export default function Card({
       onDragStart={handleDragStart}
       onDragEnd={handleDragEnd}
       onPointerDown={handlePointerDown}
+      onClick={handleClick}
       onDoubleClick={handleDoubleClick}
       transition={{ type: "spring", stiffness: 300, damping: 25 }}
       whileDrag={{
         boxShadow: "0 25px 50px rgba(0,0,0,0.45)",
       }}
-      whileHover={!isDragging ? { scale: 2 } : {}}
-      onHoverStart={() => setShowInfo(true)}
-      onHoverEnd={() => setShowInfo(false)}
     >
       {/* Card body */}
       <div
@@ -136,7 +163,6 @@ export default function Card({
         {/* Remove button */}
         <button
           className="absolute top-1 right-1 w-5 h-5 rounded-full bg-black/50 hover:bg-red-600/80 text-white/70 hover:text-white text-[0.6rem] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-200 z-10"
-          style={{ opacity: showInfo ? 1 : undefined }}
           onPointerDown={(e) => e.stopPropagation()}
           onClick={(e) => {
             e.stopPropagation();
@@ -148,20 +174,7 @@ export default function Card({
         </button>
       </div>
 
-      {/* Hover tooltip */}
-      {showInfo && !isDragging && (
-        <motion.div
-          initial={{ opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: 6 }}
-          className="absolute -bottom-16 left-1/2 -translate-x-1/2 w-48 bg-zen-surface/95 backdrop-blur border border-white/10 rounded-md px-3 py-2 pointer-events-none z-50"
-        >
-          <p className="font-serif text-xs text-zen-accent">{card.nameZh}</p>
-          <p className="text-[0.6rem] text-zen-muted leading-snug mt-0.5">
-            {card.descriptionZh}
-          </p>
-        </motion.div>
-      )}
+
     </motion.div>
   );
 }

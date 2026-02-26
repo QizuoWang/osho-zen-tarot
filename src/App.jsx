@@ -52,11 +52,11 @@ export default function App() {
     );
   }, []);
 
-  // Toggle rotation (0 ↔ 180)
+  // Rotate by 90° each click (always clockwise)
   const toggleRotation = useCallback((id) => {
     setActiveCards((ac) =>
       ac.map((c) =>
-        c.id === id ? { ...c, rotation: c.rotation === 0 ? 180 : 0 } : c
+        c.id === id ? { ...c, rotation: c.rotation + 90 } : c
       )
     );
   }, []);
